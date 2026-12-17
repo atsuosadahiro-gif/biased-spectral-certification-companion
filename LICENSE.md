@@ -1,0 +1,1 @@
+Copyright © 2026 Atsuo Sadahiro. All contents of the unmodified submitted source archive (manuscript, original verification code and data), and the author's accompanying documentation, are offered under Creative Commons Attribution 4.0 International, to the extent of the author's rights. License: https://creativecommons.org/licenses/by/4.0/ .
